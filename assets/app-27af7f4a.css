@@ -184,4 +184,4 @@ h1{font-size:clamp(35px,4.8vw,68px);line-height:1}h2{font-size:clamp(28px,3.2vw,
 .rm li{border-top:1px solid #D2DCD6;min-height:54px}.rm li b{font-weight:600;font-size:16px;line-height:1.2}.rm li span{position:relative;display:block;height:54px;background:repeating-linear-gradient(90deg,#E3EAE6 0 1px,transparent 1px 20%)}.rm li i{position:absolute;top:10px;height:34px;border-radius:6px;display:flex;align-items:center;padding:0 12px;font-size:14px;font-weight:500;white-space:nowrap;overflow:hidden}.rm .d{background:#fff;color:#06362E;border:1.5px solid #0A5C48}.rm .u{background:#0A5C48;color:#fff}.rm .n{background:#06362E;color:#fff}.rm .i{background:#EADFCC;color:#06362E}
 @media(max-width:760px){.rm{padding:20px 14px}.rm .rh,.rm li{grid-template-columns:minmax(0,1fr)}.rh{gap:10px!important}.rh span{font-size:12.5px}.rm li{padding-top:10px}.rm li span{height:44px}.rm li i{top:6px;height:30px;font-size:12px;padding:0 5px}}
 
-#rc{min-height:78px}.cap .fe1 a{color:inherit}
+#rc{min-height:78px}.cap [hidden]{display:none!important}.cap .fe1 a{color:inherit}
